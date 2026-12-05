@@ -42,6 +42,10 @@ each child.*
 [r/HighballDaily](https://www.reddit.com/r/HighballDaily/), where Reddit
 communities make calls on the forecast and race to beat the meteorologist.*
 
+![Three Highball screens on phones: the feed card in a Reddit post, today's
+calls with Over/Under picks, and the results screen with points and
+streak](12-real-screens_2.png)
+
 - **Stack:** TypeScript, Reddit Devvit, React 19, Hono, Vite, Tailwind 4.
 
 ### 🎬 [Polish Duo](https://polishduo.com)
@@ -51,15 +55,6 @@ restarts and dead air. Nothing is uploaded.*
 
 - **Stack:** Swift, AVFoundation, on-device speech recognition, StoreKit.
 
-### ⚔️ [Open Source Quest](https://www.opensourcequest.com)
-
-*A full-stack gamification platform that synthesizes GitHub contribution data
-into high-fidelity RPG identities.*
-
-- **Backend:** Node.js, TypeScript, Express, MongoDB (Mongoose), GitHub API
-  (Octokit), Node-cache.
-- **Frontend:** React 19, Vite, React Router 7, Tailwind 4, Framer Motion,
-  Lucide.
 
 ---
 
